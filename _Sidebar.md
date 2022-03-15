@@ -1,4 +1,6 @@
 ### [[Introduction|Home]]
+### [[Installation]]
+### [[Translation]]
 ### Crafting
 * Tier 1
 * Tier 2
